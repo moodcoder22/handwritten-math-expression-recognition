@@ -78,7 +78,7 @@ This project tackles the challenge of recognizing handwritten mathematical expre
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/handwritten-math-expression-recognition.git
+git clone https://github.com/moodcoder22/handwritten-math-expression-recognition.git
 cd handwritten-math-expression-recognition
 ```
 
@@ -227,7 +227,7 @@ If you use this project in your research, please cite:
 ```bibtex
 @project{handwritten_math_recognition_2026,
   title={Handwritten Mathematical Expression Recognition from Stroke-Based Input Data},
-  author={Your Name},
+  author={Ranjitha Kolar Srinivas},
   year={2026},
   note={COMP41780 - Foundations of Deep Learning, University College Dublin}
 }

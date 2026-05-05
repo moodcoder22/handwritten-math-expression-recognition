@@ -136,10 +136,16 @@ dmypy.json
 .LSOverride
 
 # Model checkpoints and large files
+# Ignore all pth files by default
 *.pth
-*.pt
+# But allow best models
+!*/best_*model.pth
+
+# Ignore dataset files (too large)
 *.h5
 *.hdf5
+
+# Ignore pickle files
 *.pkl
 *.pickle
 
@@ -147,6 +153,10 @@ dmypy.json
 *.tmp
 tmp/
 temp/
+
+# Academic/Personal files
+*.pdf
+*.zip
 
 # OS specific
 Thumbs.db
